@@ -2,7 +2,8 @@ name: Update snow report
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # daily ~5:17am Eastern (10:17 UTC)
+    - cron: "17 10 * * *"   # daily ~5:17am Eastern (10:17 UTC); GitHub often runs this hours late
+  # The daily email task also starts this workflow (workflow_dispatch) at 8:31am ET so its data is fresh.
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,6 +26,8 @@ jobs:
           node-version: 24
       - name: Build snow.json
         run: node src/update.ts
+      - name: Build changes.json (vs previous day)
+        run: node src/changes.ts
       - name: Commit if changed
         run: |
           git config user.name "snow-report-bot"
