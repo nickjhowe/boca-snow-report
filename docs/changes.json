@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:28:56.170Z",
+  "generatedAt": "2026-12-07T23:08:15.877Z",
   "comparedWith": "2026-12-06T18:46:40.865Z",
   "note": "Snow in inches. Forecast changes compare the same dates in today's and the previous day's forecast (summit elevation).",
   "errors": [],
@@ -278,18 +278,18 @@
         "next3Days": {
           "from": "2026-12-07",
           "to": "2026-12-09",
-          "totalIn": 4.3,
+          "totalIn": 3.9,
           "comparedDays": 3,
           "yesterdaySaidIn": 4.6,
-          "changeIn": -0.2
+          "changeIn": -0.6
         },
         "next7Days": {
           "from": "2026-12-07",
           "to": "2026-12-13",
-          "totalIn": 9.7,
+          "totalIn": 9.3,
           "comparedDays": 7,
           "yesterdaySaidIn": 8.5,
-          "changeIn": 1.2
+          "changeIn": 0.8
         },
         "days8to16": {
           "from": "2026-12-14",
@@ -300,6 +300,13 @@
           "changeIn": 3.3
         },
         "notableDays": [
+          {
+            "date": "2026-12-08",
+            "label": "Tue, Dec 8",
+            "nowIn": 2.6,
+            "wasIn": 3.6,
+            "changeIn": -1
+          },
           {
             "date": "2026-12-13",
             "label": "Sun, Dec 13",
@@ -316,7 +323,7 @@
           },
           {
             "date": "2026-12-08",
-            "in": 3
+            "in": 2.6
           },
           {
             "date": "2026-12-09",
