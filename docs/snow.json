@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:33:54.612Z",
+  "generatedAt": "2026-12-17T16:44:23.782Z",
   "trips": [
     {
       "id": "vail",
@@ -28,7 +28,7 @@
         "newSnow7dCm": 15.2,
         "sweMm": 81.3,
         "pctOfMedian": 55,
-        "stale": false
+        "stale": true
       },
       "resortReport": {
         "source": "Resort snow report (via OnTheSnow)",
@@ -267,7 +267,7 @@
             "precipProb": 32
           }
         ],
-        "stale": false
+        "stale": true
       },
       "climatology": {
         "method": "SNOTEL daily snow depth gains",
@@ -354,7 +354,7 @@
             "newSnowCm": 0
           }
         ],
-        "stale": false
+        "stale": true
       },
       "tripForecast": null
     },
@@ -385,7 +385,7 @@
         "newSnow7dCm": 53.3,
         "sweMm": 231.1,
         "pctOfMedian": 67,
-        "stale": false
+        "stale": true
       },
       "resortReport": {
         "source": "Resort snow report (via OnTheSnow)",
@@ -624,7 +624,7 @@
             "precipProb": 28
           }
         ],
-        "stale": false
+        "stale": true
       },
       "climatology": {
         "method": "SNOTEL daily snow depth gains",
@@ -711,7 +711,7 @@
             "newSnowCm": 33
           }
         ],
-        "stale": false
+        "stale": true
       },
       "tripForecast": null
     },
@@ -742,23 +742,19 @@
         "newSnow7dCm": 50.8,
         "sweMm": 274.3,
         "pctOfMedian": 75,
-        "stale": false
+        "stale": true
       },
       "resortReport": {
         "source": "Resort snow report (via OnTheSnow)",
-        "updated": "Dec 16",
+        "updated": "Dec 17",
         "depthCm": 111.8,
         "baseCm": 30.48,
         "middleCm": 55.88,
         "summitCm": 111.76,
-        "newSnow24hCm": 0,
-        "newSnow48hCm": 5.08,
-        "newSnow72hCm": 25.4,
+        "newSnow24hCm": 2.54,
+        "newSnow48hCm": 2.54,
+        "newSnow72hCm": 7.62,
         "history": [
-          {
-            "date": "2026-12-09",
-            "cm": 10.16
-          },
           {
             "date": "2026-12-10",
             "cm": 2.54
@@ -789,10 +785,10 @@
           },
           {
             "date": "2026-12-17",
-            "cm": 1.42
+            "cm": 2.54
           }
         ],
-        "newSnow7dCm": 31.9,
+        "newSnow7dCm": 33,
         "liftsOpen": 8,
         "liftsTotal": 14,
         "runsOpen": 66,
@@ -985,7 +981,7 @@
             "precipProb": 26
           }
         ],
-        "stale": false
+        "stale": true
       },
       "climatology": {
         "method": "SNOTEL daily snow depth gains",
@@ -1072,7 +1068,7 @@
             "newSnowCm": 5.1
           }
         ],
-        "stale": false
+        "stale": true
       },
       "tripForecast": null
     },
@@ -1095,7 +1091,7 @@
         "station": "JMA Hakuba village station",
         "stationElevM": 701,
         "distanceKm": 3,
-        "asOf": "2026-12-17T22:00+09:00",
+        "asOf": "2026-12-18T01:00+09:00",
         "depthCm": 0,
         "depthChange24hCm": 0,
         "depthChange7dCm": 0,
@@ -1342,7 +1338,7 @@
             "precipProb": 80
           }
         ],
-        "stale": false
+        "stale": true
       },
       "climatology": {
         "method": "JMA daily snowfall, etrn block 0396",
@@ -1434,5 +1430,16 @@
       "tripForecast": null
     }
   ],
-  "errors": []
+  "errors": [
+    "vail/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=39.6205&longitude=-106.3735&elevation=3050&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "vail/climatology: fetch failed",
+    "vail/observed: fetch failed",
+    "steamboat/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4572&longitude=-106.7853&elevation=3221&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "steamboat/climatology: fetch failed",
+    "steamboat/observed: fetch failed",
+    "whitefish/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=48.4855&longitude=-114.3525&elevation=2078&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "whitefish/climatology: fetch failed",
+    "whitefish/observed: fetch failed",
+    "hakuba/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=36.6989&longitude=137.8317&elevation=1831&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16"
+  ]
 }

@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-17T13:33:54.612Z",
+  "generatedAt": "2026-12-17T16:44:23.782Z",
   "comparedWith": "2026-12-16T19:58:28.040Z",
   "note": "Snow in inches. Forecast changes compare the same dates in today's and the previous day's forecast (summit elevation).",
-  "errors": [],
+  "errors": [
+    "vail/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=39.6205&longitude=-106.3735&elevation=3050&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "vail/climatology: fetch failed",
+    "vail/observed: fetch failed",
+    "steamboat/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4572&longitude=-106.7853&elevation=3221&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "steamboat/climatology: fetch failed",
+    "steamboat/observed: fetch failed",
+    "whitefish/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=48.4855&longitude=-114.3525&elevation=2078&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "whitefish/climatology: fetch failed",
+    "whitefish/observed: fetch failed",
+    "hakuba/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=36.6989&longitude=137.8317&elevation=1831&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16"
+  ],
   "trips": [
     {
       "id": "vail",
@@ -262,8 +273,8 @@
       "tripEnd": "2027-02-13",
       "daysToGo": 51,
       "last24h": {
-        "newSnowIn": 0,
-        "source": "resort report (Dec 16)",
+        "newSnowIn": 1,
+        "source": "resort report (Dec 17)",
         "baseIn": 44,
         "baseChangeIn": 0,
         "liftsOpen": 8,
