@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:32:13.211Z",
+  "generatedAt": "2026-12-18T16:21:55.970Z",
   "comparedWith": "2026-12-17T16:44:23.782Z",
   "note": "Snow in inches. Forecast changes compare the same dates in today's and the previous day's forecast (summit elevation).",
   "errors": [],
@@ -256,33 +256,33 @@
       "daysToGo": 50,
       "last24h": {
         "newSnowIn": 1,
-        "source": "resort report (Dec 17)",
+        "source": "resort report (Dec 18)",
         "baseIn": 44,
         "baseChangeIn": 0,
-        "liftsOpen": 8,
+        "liftsOpen": 10,
         "liftsTotal": 14,
-        "liftsChange": 0,
-        "runsOpen": 66,
+        "liftsChange": 2,
+        "runsOpen": 69,
         "runsTotal": 111,
-        "runsChange": 0,
+        "runsChange": 3,
         "pctOfMedian": 77
       },
       "forecast": {
         "next3Days": {
           "from": "2026-12-18",
           "to": "2026-12-20",
-          "totalIn": 11,
+          "totalIn": 8.4,
           "comparedDays": 3,
           "yesterdaySaidIn": 11.8,
-          "changeIn": -0.8
+          "changeIn": -3.4
         },
         "next7Days": {
           "from": "2026-12-18",
           "to": "2026-12-24",
-          "totalIn": 13.7,
+          "totalIn": 11.1,
           "comparedDays": 7,
           "yesterdaySaidIn": 13.5,
-          "changeIn": 0.2
+          "changeIn": -2.4
         },
         "days8to16": {
           "from": "2026-12-25",
@@ -296,23 +296,9 @@
           {
             "date": "2026-12-18",
             "label": "Fri, Dec 18",
-            "nowIn": 4.1,
+            "nowIn": 3.5,
             "wasIn": 6.1,
-            "changeIn": -2
-          },
-          {
-            "date": "2026-12-19",
-            "label": "Sat, Dec 19",
-            "nowIn": 4,
-            "wasIn": 1.4,
-            "changeIn": 2.6
-          },
-          {
-            "date": "2026-12-20",
-            "label": "Sun, Dec 20",
-            "nowIn": 2.9,
-            "wasIn": 4.3,
-            "changeIn": -1.4
+            "changeIn": -2.6
           },
           {
             "date": "2026-12-21",
@@ -340,15 +326,15 @@
         "daily": [
           {
             "date": "2026-12-18",
-            "in": 4.1
+            "in": 3.5
           },
           {
             "date": "2026-12-19",
-            "in": 4
+            "in": 1.5
           },
           {
             "date": "2026-12-20",
-            "in": 2.9
+            "in": 3.3
           },
           {
             "date": "2026-12-21",
@@ -426,37 +412,30 @@
       },
       "forecast": {
         "next3Days": {
-          "from": "2026-12-18",
-          "to": "2026-12-20",
-          "totalIn": 2.6,
+          "from": "2026-12-19",
+          "to": "2026-12-21",
+          "totalIn": 3.5,
           "comparedDays": 3,
-          "yesterdaySaidIn": 8.7,
-          "changeIn": -6.1
+          "yesterdaySaidIn": 6.5,
+          "changeIn": -3
         },
         "next7Days": {
-          "from": "2026-12-18",
-          "to": "2026-12-24",
-          "totalIn": 5.2,
+          "from": "2026-12-19",
+          "to": "2026-12-25",
+          "totalIn": 4.2,
           "comparedDays": 7,
-          "yesterdaySaidIn": 10.9,
-          "changeIn": -5.7
+          "yesterdaySaidIn": 11.9,
+          "changeIn": -7.7
         },
         "days8to16": {
-          "from": "2026-12-25",
-          "to": "2027-01-02",
-          "totalIn": 51,
-          "comparedDays": 8,
-          "yesterdaySaidIn": 56.8,
-          "changeIn": -12.4
+          "from": "2026-12-26",
+          "to": "2027-01-03",
+          "totalIn": 50.4,
+          "comparedDays": 7,
+          "yesterdaySaidIn": 51.3,
+          "changeIn": -7.5
         },
         "notableDays": [
-          {
-            "date": "2026-12-18",
-            "label": "Fri, Dec 18",
-            "nowIn": 1.5,
-            "wasIn": 4.5,
-            "changeIn": -3
-          },
           {
             "date": "2026-12-20",
             "label": "Sun, Dec 20",
@@ -509,10 +488,6 @@
         ],
         "tripWindow": null,
         "daily": [
-          {
-            "date": "2026-12-18",
-            "in": 1.5
-          },
           {
             "date": "2026-12-19",
             "in": 0.2
@@ -572,6 +547,10 @@
           {
             "date": "2027-01-02",
             "in": 6.6
+          },
+          {
+            "date": "2027-01-03",
+            "in": 0
           }
         ]
       }
