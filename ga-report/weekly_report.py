@@ -22,6 +22,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -138,7 +139,7 @@ def fetch(today: dt.date) -> dict:
     cur, prev = dr(start, end, "cur"), dr(prev_start, prev_end, "prev")
 
     week_metrics = [{"name": m} for m in
-                    ("activeUsers", "newUsers", "sessions", "screenPageViews", "userEngagementDuration")]
+                    ("activeUsers", "newUsers", "sessions", "engagedSessions", "screenPageViews", "userEngagementDuration")]
     first = batch_run(token, prop, [
         # 0: weekly totals for the last 5 ISO weeks (this + 4 before)
         {"dateRanges": [dr(avg_start, end, "all")],
@@ -218,10 +219,22 @@ def fmt_dur(seconds: float) -> str:
 
 
 def short_title(title: str) -> str:
-    for suffix in (" - South Florida Ski & Adventure Club", " - Boca Ski Club"):
+    for suffix in (" - South Florida Ski & Adventure Club", " - Boca Ski Club", " | Boca Ski Club", " | South Florida Ski & Adventure Club"):
         if title.endswith(suffix):
             title = title[: -len(suffix)]
+    for prefix in ("Boca Ski Club - ",):
+        if title.startswith(prefix):
+            title = title[len(prefix):]
     return title or "(no title)"
+
+
+def norm_path(path: str) -> str:
+    """Fold /event-123/Registration, ?query etc. into one row per page."""
+    path = path.split("?")[0]
+    m = re.match(r"^/event-(\d+)", path, re.I)
+    if m:
+        return f"/event-{m.group(1)}"
+    return path.rstrip("/").lower() or "/"
 
 
 def build(d: dict) -> tuple[str, str]:
@@ -242,6 +255,7 @@ def build(d: dict) -> tuple[str, str]:
         ("Visitors", "activeUsers"),
         ("New visitors", "newUsers"),
         ("Visits", "sessions"),
+        ("Engaged visits (10s+ or 2+ pages)", "engagedSessions"),
         ("Page views", "screenPageViews"),
     ]
     start = dt.date.fromisoformat(d["start"])
@@ -282,10 +296,10 @@ def build(d: dict) -> tuple[str, str]:
     parts.append(table(["", "This week", "vs last week", "vs 4-wk avg"], body))
 
     # Pages
-    pages = by_range(d["pages"], lambda r: r["pagePath"])
+    pages = by_range(d["pages"], lambda r: norm_path(r["pagePath"]))
     titles = {}
-    for r in d["pages"]:
-        titles.setdefault(r["pagePath"], short_title(r["pageTitle"]))
+    for r in sorted(d["pages"], key=lambda r: -r["screenPageViews"]):
+        titles.setdefault(norm_path(r["pagePath"]), short_title(r["pageTitle"]))
     top = sorted(pages.items(), key=lambda kv: -kv[1]["cur"])[:10]
     body = []
     for path, v in top:
@@ -295,14 +309,14 @@ def build(d: dict) -> tuple[str, str]:
     parts.append(table(["Page", "Views", "vs last week"], body))
 
     # Trips and events
-    events = [(p, v) for p, v in pages.items() if p.lower().startswith("/event-") and (v["cur"] or v["prev"])]
+    events = [(p, v) for p, v in pages.items() if p.startswith("/event-") and (v["cur"] or v["prev"])]
     events.sort(key=lambda kv: -kv[1]["cur"])
     body = []
     for path, v in events[:12]:
         link = f'<a href="{SITE}{html.escape(path)}" style="color:#1f3a5f;text-decoration:none">{html.escape(titles[path])}</a>'
         body.append(f"<tr><td {td}>{link}</td><td {tdr}>{v['cur']:,.0f}</td><td {tdr}>{chg(v['cur'], v['prev'])}</td></tr>")
     for path, label in KEY_PAGES.items():
-        v = next((vv for p, vv in pages.items() if p.lower().rstrip("/") == path), {"cur": 0, "prev": 0})
+        v = pages.get(path, {"cur": 0, "prev": 0})
         body.append(f"<tr><td {td}><i>{label}</i></td><td {tdr}>{v['cur']:,.0f}</td><td {tdr}>{chg(v['cur'], v['prev'])}</td></tr>")
     parts.append('<h3 style="color:#1f3a5f">Trips, events and key pages</h3>')
     parts.append(table(["Page", "Views", "vs last week"], body))
@@ -355,7 +369,7 @@ def sample(today: dt.date) -> dict:
         wk = avg_start + dt.timedelta(days=7 * i)
         y, w, _ = wk.isocalendar()
         weekly.append({"isoYearIsoWeek": f"{y}{w:02d}", "activeUsers": u, "newUsers": n,
-                       "sessions": s, "screenPageViews": v, "userEngagementDuration": e})
+                       "sessions": s, "engagedSessions": s * 0.6, "screenPageViews": v, "userEngagementDuration": e})
     pg = [("/", "Home", 310, 280), ("/trips", "Trips", 140, 120), ("/event-6631536", "Steamboat 2027", 95, 70),
           ("/snow-report", "Snow Report", 88, 40), ("/event-6685081", "Whitefish 2027", 72, 75),
           ("/join", "Join", 55, 48), ("/events", "Social Events", 50, 52),
