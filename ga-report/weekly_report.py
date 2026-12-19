@@ -182,7 +182,13 @@ def fetch(today: dt.date) -> dict:
          "limit": 200},
     ])
     reps = first + second
+    gsc = None
+    try:
+        gsc = fetch_gsc(start, end, prev_start, prev_end)
+    except Exception as e:  # never let search terms stop the main report
+        print(f"Search Console skipped: {e}", file=sys.stderr)
     return {
+        "gsc": gsc,
         "start": start.isoformat(), "end": end.isoformat(),
         "weekly": rows(reps[0]),
         "pages": rows(reps[1]),
@@ -190,6 +196,55 @@ def fetch(today: dt.date) -> dict:
         "devices": rows(reps[3]),
         "cities": rows(reps[4]),
         "sources": rows(reps[5]),
+    }
+
+
+# ---------------------------------------------------------------- Search Console
+
+GSC_API = "https://searchconsole.googleapis.com/webmasters/v3"
+
+
+def gsc_token() -> str | None:
+    """Access token from Nick's OAuth refresh token (GSC_CLIENT_ID/SECRET/REFRESH_TOKEN)."""
+    v = {k: os.environ.get(k, "").strip().strip('"').strip("'")
+         for k in ("GSC_CLIENT_ID", "GSC_CLIENT_SECRET", "GSC_REFRESH_TOKEN")}
+    if not all(v.values()):
+        return None
+    body = urllib.parse.urlencode({"client_id": v["GSC_CLIENT_ID"], "client_secret": v["GSC_CLIENT_SECRET"],
+                                   "refresh_token": v["GSC_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    with urllib.request.urlopen("https://oauth2.googleapis.com/token", body, timeout=30) as r:
+        return json.load(r)["access_token"]
+
+
+def gsc_call(token: str, path: str, payload: dict | None = None) -> dict:
+    req = urllib.request.Request(f"{GSC_API}/{path}", data=json.dumps(payload).encode() if payload else None,
+                                 headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def fetch_gsc(start, end, prev_start, prev_end) -> dict | None:
+    token = gsc_token()
+    if not token:
+        return None
+    sites = [x["siteUrl"] for x in gsc_call(token, "sites").get("siteEntry", [])
+             if "bocaskiclub.com" in x["siteUrl"] and x.get("permissionLevel") != "siteUnverifiedUser"]
+    if not sites:
+        raise RuntimeError("bocaskiclub.com not found in Search Console")
+    site = sorted(sites, key=lambda u: not u.startswith("sc-domain:"))[0]
+    path = f"sites/{urllib.parse.quote(site, safe='')}/searchAnalytics/query"
+
+    def q(a, b, dims, limit=25):
+        return gsc_call(token, path, {"startDate": a.isoformat(), "endDate": b.isoformat(),
+                                      "dimensions": dims, "rowLimit": limit}).get("rows", [])
+    tot = lambda rs: {"clicks": sum(r["clicks"] for r in rs), "impressions": sum(r["impressions"] for r in rs)}
+    prev_q = {r["keys"][0]: r for r in q(prev_start, prev_end, ["query"], 250)}
+    return {
+        "site": site,
+        "total": tot(q(start, end, [])), "total_prev": tot(q(prev_start, prev_end, [])),
+        "queries": [{"query": r["keys"][0], "clicks": r["clicks"], "impressions": r["impressions"],
+                     "position": r["position"], "prev_clicks": prev_q.get(r["keys"][0], {}).get("clicks", 0)}
+                    for r in q(start, end, ["query"], 250)],
     }
 
 
@@ -520,6 +575,31 @@ def build(d: dict) -> tuple[str, str]:
     head = th("Source", "56%") + th("Visits", "18%", "right") + th("Change", "26%", "right")
     parts.append(card(h2("Where visitors came from") + table(head, body)))
 
+    # ---- What people searched on Google (Search Console; skipped when not configured)
+    g = d.get("gsc")
+    if g and (g["total"]["impressions"] or g["queries"]):
+        qs = sorted(g["queries"], key=lambda r: (-r["clicks"], -r["impressions"]))[:10]
+        body = []
+        for i, r in enumerate(qs):
+            last = "border-bottom:0;" if i == len(qs) - 1 else ""
+            body.append("<tr>" + td(f"<b>{esc(r['query'])}</b>", extra=last)
+                        + td(f"{r['clicks']:,.0f}", "right", last)
+                        + td(f"{r['impressions']:,.0f}", "right", last)
+                        + td(f"{r['position']:.0f}", "right", last + f"color:{GREY};") + "</tr>")
+        t, tp = g["total"], g["total_prev"]
+        ctext, ccol = change(t["clicks"], tp["clicks"])
+        intro = (f'<div style="font-family:{FONT};font-size:14px;line-height:21px;color:{INK};padding-bottom:8px">'
+                 f"The club showed up in Google searches <b>{t['impressions']:,.0f} times</b> and got "
+                 f"<b>{t['clicks']:,.0f} clicks</b> "
+                 f'(<span style="color:{ccol};font-weight:bold">{ctext}</span> vs last week).</div>')
+        head = (th("Search term", "52%") + th("Clicks", "16%", "right") + th("Shown", "16%", "right")
+                + th("Rank", "16%", "right"))
+        note = (f'<div style="font-family:{FONT};font-size:12px;line-height:18px;color:{GREY};padding-top:8px">'
+                "From Google Search Console. Google hides rare searches for privacy, and the last day or two "
+                "of the week may still be filling in. Rank is the average position in Google results.</div>")
+        parts.append(card(h2("What people searched on Google") + intro
+                          + (table(head, body) if body else "") + note))
+
     # ---- Why the jump isn't real growth (only when the rules say so)
     if suspicious:
         signs = []
@@ -637,6 +717,13 @@ def sample(today: dt.date) -> dict:
                    [("Singapore", "Singapore", 96), ("Miami", "United States", 31), ("New York", "United States", 16),
                     ("Boca Raton", "United States", 12), ("Chicago", "United States", 8)]],
         "sources": srcs,
+        "gsc": {"site": "sc-domain:bocaskiclub.com",
+                "total": {"clicks": 64, "impressions": 2210}, "total_prev": {"clicks": 51, "impressions": 1980},
+                "queries": [{"query": q, "clicks": c, "impressions": i, "position": p, "prev_clicks": c}
+                            for q, c, i, p in [("boca ski club", 31, 120, 1.2), ("ski club boca raton", 9, 85, 1.8),
+                                               ("south florida ski club", 6, 210, 3.4),
+                                               ("ski trips from florida", 3, 340, 8.9),
+                                               ("group ski trips", 1, 520, 24.0)]]},
     }
 
 
