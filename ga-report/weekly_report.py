@@ -280,8 +280,6 @@ def source_group(src: str) -> str:
         return "Gym flyer QR code"
     if "personify" in s:
         return "Back from paying online"
-    if "wildapricot" in s:
-        return "Old Wild Apricot address"
     if any(k in s for k in ("chatgpt", "openai", "perplexity", "claude.ai", "gemini", "copilot")):
         return "ChatGPT & other AI assistants"
     if "mail" not in s and any(k in s for k in ("google", "bing", "duckduckgo", "yahoo", "ecosia", "brave", "baidu", "yandex")):
@@ -409,7 +407,9 @@ def build(d: dict) -> tuple[str, str]:
     join = pages.get("/join", {"cur": 0.0, "prev": 0.0})
 
     # Sources, grouped into plain English
-    src = by_range(d["sources"], lambda r: source_group(r["sessionSource"]))
+    # Left out: the old bocaskiclub.wildapricot.org address only forwards crawlers to the site.
+    src = by_range([r for r in d["sources"] if "wildapricot" not in r["sessionSource"].lower()],
+                   lambda r: source_group(r["sessionSource"]))
     flyer = src.get("Gym flyer QR code", {"cur": 0.0, "prev": 0.0})
 
     # Is this week's jump real? Fixed rules, no judgement calls.
