@@ -131,7 +131,7 @@ def dr(a: dt.date, b: dt.date, name: str) -> dict:
 # ---------------------------------------------------------------- fetch
 
 def fetch(today: dt.date) -> dict:
-    prop = os.environ.get("GA_PROPERTY_ID", "").strip().strip('"')
+    prop = os.environ.get("GA_PROPERTY_ID", "336304183").strip().strip('"')  # bocaskiclub.com GA4
     if not prop:
         sys.exit("Missing GA_PROPERTY_ID.")
     token = access_token(load_key())
