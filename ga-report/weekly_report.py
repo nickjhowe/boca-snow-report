@@ -208,6 +208,8 @@ def gsc_token() -> str | None:
     """Access token from Nick's OAuth refresh token (GSC_CLIENT_ID/SECRET/REFRESH_TOKEN)."""
     v = {k: os.environ.get(k, "").strip().strip('"').strip("'")
          for k in ("GSC_CLIENT_ID", "GSC_CLIENT_SECRET", "GSC_REFRESH_TOKEN")}
+    # The client ID isn't secret (it appears in every Google sign-in link), so default it.
+    v["GSC_CLIENT_ID"] = v["GSC_CLIENT_ID"] or "267165704212-6au5khqesm3igpabdu90k1vrboluaq6u.apps.googleusercontent.com"
     if not all(v.values()):
         return None
     body = urllib.parse.urlencode({"client_id": v["GSC_CLIENT_ID"], "client_secret": v["GSC_CLIENT_SECRET"],
