@@ -601,6 +601,12 @@ def build(d: dict) -> tuple[str, str]:
                 "of the week may still be filling in. Rank is the average position in Google results.</div>")
         parts.append(card(h2("What people searched on Google") + intro
                           + (table(head, body) if body else "") + note))
+    elif g:  # connected, but Google hasn't collected any search data yet
+        parts.append(card(h2("What people searched on Google")
+                          + f'<div style="font-family:{FONT};font-size:14px;line-height:21px;color:{GREY}">'
+                            "Coming soon. The site was only recently connected to Google Search Console, so Google "
+                            "is still collecting data. The search terms people use to find the club will start "
+                            "appearing here in the next week or two.</div>"))
 
     # ---- Why the jump isn't real growth (only when the rules say so)
     if suspicious:
