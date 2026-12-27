@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:31:59.120Z",
+  "generatedAt": "2026-12-27T17:00:15.671Z",
   "trips": [
     {
       "id": "vail",
@@ -88,28 +88,28 @@
         "today": "2026-12-27",
         "modelSnowLast24hCm": 0.3,
         "modelSnowLast7dCm": 2.9,
-        "next7dSnowCm": 8.1,
+        "next7dSnowCm": 7.8,
         "days": [
           {
             "date": "2026-12-27",
-            "snowCm": 0.3,
-            "summitSnowCm": 0.3,
-            "tMaxC": -5.5,
-            "tMinC": -12.6,
-            "summitTMinC": -14.8,
-            "code": 73,
-            "windMaxKmh": 26.8,
-            "precipProb": 8
+            "snowCm": 0,
+            "summitSnowCm": 0,
+            "tMaxC": -5.4,
+            "tMinC": -13,
+            "summitTMinC": -15.6,
+            "code": 3,
+            "windMaxKmh": 27.6,
+            "precipProb": 9
           },
           {
             "date": "2026-12-28",
             "snowCm": 0,
             "summitSnowCm": 0,
             "tMaxC": -1.5,
-            "tMinC": -12.7,
-            "summitTMinC": -15.8,
+            "tMinC": -13.1,
+            "summitTMinC": -15.7,
             "code": 3,
-            "windMaxKmh": 15,
+            "windMaxKmh": 14.5,
             "precipProb": 0
           },
           {
@@ -120,8 +120,8 @@
             "tMinC": -15.9,
             "summitTMinC": -19,
             "code": 3,
-            "windMaxKmh": 13.5,
-            "precipProb": 4
+            "windMaxKmh": 17.9,
+            "precipProb": 2
           },
           {
             "date": "2026-12-30",
@@ -143,7 +143,7 @@
             "summitTMinC": -15.8,
             "code": 71,
             "windMaxKmh": 10.2,
-            "precipProb": 3
+            "precipProb": 6
           },
           {
             "date": "2027-01-01",
@@ -154,7 +154,7 @@
             "summitTMinC": -13,
             "code": 3,
             "windMaxKmh": 13.8,
-            "precipProb": 7
+            "precipProb": 4
           },
           {
             "date": "2027-01-02",
@@ -165,7 +165,7 @@
             "summitTMinC": -11.6,
             "code": 75,
             "windMaxKmh": 14.2,
-            "precipProb": 70
+            "precipProb": 76
           },
           {
             "date": "2027-01-03",
@@ -176,7 +176,7 @@
             "summitTMinC": -16.5,
             "code": 85,
             "windMaxKmh": 9.5,
-            "precipProb": 73
+            "precipProb": 80
           },
           {
             "date": "2027-01-04",
@@ -187,7 +187,7 @@
             "summitTMinC": -18.9,
             "code": 71,
             "windMaxKmh": 9.6,
-            "precipProb": 18
+            "precipProb": 23
           },
           {
             "date": "2027-01-05",
@@ -198,7 +198,7 @@
             "summitTMinC": -18.4,
             "code": 45,
             "windMaxKmh": 9.3,
-            "precipProb": 16
+            "precipProb": 13
           },
           {
             "date": "2027-01-06",
@@ -209,7 +209,7 @@
             "summitTMinC": -18,
             "code": 73,
             "windMaxKmh": 10,
-            "precipProb": 13
+            "precipProb": 11
           },
           {
             "date": "2027-01-07",
@@ -453,23 +453,23 @@
           {
             "date": "2026-12-27",
             "snowCm": 0,
-            "summitSnowCm": 0.5,
+            "summitSnowCm": 0.3,
             "tMaxC": -2.3,
-            "tMinC": -10.2,
-            "summitTMinC": -14.6,
+            "tMinC": -11.2,
+            "summitTMinC": -15.8,
             "code": 3,
-            "windMaxKmh": 13.4,
-            "precipProb": 29
+            "windMaxKmh": 12,
+            "precipProb": 26
           },
           {
             "date": "2026-12-28",
             "snowCm": 0,
             "summitSnowCm": 0,
-            "tMaxC": -2.3,
-            "tMinC": -11.2,
-            "summitTMinC": -14.5,
+            "tMaxC": -2.8,
+            "tMinC": -11.7,
+            "summitTMinC": -15.9,
             "code": 3,
-            "windMaxKmh": 18,
+            "windMaxKmh": 16.3,
             "precipProb": 1
           },
           {
@@ -480,8 +480,8 @@
             "tMinC": -12.5,
             "summitTMinC": -15.6,
             "code": 3,
-            "windMaxKmh": 13.7,
-            "precipProb": 0
+            "windMaxKmh": 18,
+            "precipProb": 2
           },
           {
             "date": "2026-12-30",
@@ -492,7 +492,7 @@
             "summitTMinC": -17.7,
             "code": 73,
             "windMaxKmh": 10.4,
-            "precipProb": 7
+            "precipProb": 11
           },
           {
             "date": "2026-12-31",
@@ -503,7 +503,7 @@
             "summitTMinC": -10.5,
             "code": 73,
             "windMaxKmh": 11.3,
-            "precipProb": 7
+            "precipProb": 11
           },
           {
             "date": "2027-01-01",
@@ -514,7 +514,7 @@
             "summitTMinC": -11.8,
             "code": 45,
             "windMaxKmh": 12.6,
-            "precipProb": 10
+            "precipProb": 4
           },
           {
             "date": "2027-01-02",
@@ -525,7 +525,7 @@
             "summitTMinC": -11.4,
             "code": 71,
             "windMaxKmh": 13.4,
-            "precipProb": 58
+            "precipProb": 67
           },
           {
             "date": "2027-01-03",
@@ -536,7 +536,7 @@
             "summitTMinC": -14.9,
             "code": 85,
             "windMaxKmh": 5.4,
-            "precipProb": 58
+            "precipProb": 70
           },
           {
             "date": "2027-01-04",
@@ -547,7 +547,7 @@
             "summitTMinC": -16.4,
             "code": 71,
             "windMaxKmh": 10.5,
-            "precipProb": 18
+            "precipProb": 26
           },
           {
             "date": "2027-01-05",
@@ -569,7 +569,7 @@
             "summitTMinC": -16.6,
             "code": 73,
             "windMaxKmh": 8,
-            "precipProb": 18
+            "precipProb": 10
           },
           {
             "date": "2027-01-07",
@@ -580,7 +580,7 @@
             "summitTMinC": -22,
             "code": 45,
             "windMaxKmh": 8.7,
-            "precipProb": 10
+            "precipProb": 9
           },
           {
             "date": "2027-01-08",
@@ -749,19 +749,15 @@
       },
       "resortReport": {
         "source": "Resort snow report (via OnTheSnow)",
-        "updated": "Dec 26",
-        "depthCm": 165.1,
-        "baseCm": 66.04,
+        "updated": "Dec 27",
+        "depthCm": 172.7,
+        "baseCm": 53.34,
         "middleCm": null,
         "summitCm": 165.1,
         "newSnow24hCm": 0,
-        "newSnow48hCm": 20.32,
-        "newSnow72hCm": 35.56,
+        "newSnow48hCm": 0,
+        "newSnow72hCm": 20.32,
         "history": [
-          {
-            "date": "2026-12-19",
-            "cm": 17.78
-          },
           {
             "date": "2026-12-20",
             "cm": 7.62
@@ -792,10 +788,10 @@
           },
           {
             "date": "2026-12-27",
-            "cm": 2.67
+            "cm": 0
           }
         ],
-        "newSnow7dCm": 71.3,
+        "newSnow7dCm": 68.6,
         "liftsOpen": 12,
         "liftsTotal": 14,
         "runsOpen": 110,
@@ -809,39 +805,39 @@
         "today": "2026-12-27",
         "modelSnowLast24hCm": 0.6,
         "modelSnowLast7dCm": 21.6,
-        "next7dSnowCm": 5.4,
+        "next7dSnowCm": 4.4,
         "days": [
           {
             "date": "2026-12-27",
-            "snowCm": 1,
-            "summitSnowCm": 1,
+            "snowCm": 0,
+            "summitSnowCm": 0,
             "tMaxC": -3.3,
-            "tMinC": -6.9,
-            "summitTMinC": -9.1,
-            "code": 75,
-            "windMaxKmh": 24.1,
+            "tMinC": -7.4,
+            "summitTMinC": -9.6,
+            "code": 45,
+            "windMaxKmh": 29.7,
             "precipProb": 17
           },
           {
             "date": "2026-12-28",
             "snowCm": 0,
             "summitSnowCm": 0,
-            "tMaxC": 0.9,
-            "tMinC": -12.5,
-            "summitTMinC": -14.7,
+            "tMaxC": 0.8,
+            "tMinC": -6.6,
+            "summitTMinC": -8.8,
             "code": 3,
-            "windMaxKmh": 20.8,
+            "windMaxKmh": 18.8,
             "precipProb": 1
           },
           {
             "date": "2026-12-29",
             "snowCm": 0,
             "summitSnowCm": 0,
-            "tMaxC": -5.5,
+            "tMaxC": -1.2,
             "tMinC": -15.5,
             "summitTMinC": -17.7,
             "code": 3,
-            "windMaxKmh": 6.8,
+            "windMaxKmh": 12.7,
             "precipProb": 0
           },
           {
@@ -853,7 +849,7 @@
             "summitTMinC": -16.2,
             "code": 3,
             "windMaxKmh": 7.6,
-            "precipProb": 12
+            "precipProb": 17
           },
           {
             "date": "2026-12-31",
@@ -864,7 +860,7 @@
             "summitTMinC": -16.2,
             "code": 75,
             "windMaxKmh": 10.3,
-            "precipProb": 35
+            "precipProb": 26
           },
           {
             "date": "2027-01-01",
@@ -875,7 +871,7 @@
             "summitTMinC": -15,
             "code": 51,
             "windMaxKmh": 9,
-            "precipProb": 22
+            "precipProb": 13
           },
           {
             "date": "2027-01-02",
@@ -897,7 +893,7 @@
             "summitTMinC": -19.4,
             "code": 3,
             "windMaxKmh": 7.5,
-            "precipProb": 5
+            "precipProb": 8
           },
           {
             "date": "2027-01-04",
@@ -908,7 +904,7 @@
             "summitTMinC": -23.3,
             "code": 3,
             "windMaxKmh": 7.7,
-            "precipProb": 13
+            "precipProb": 11
           },
           {
             "date": "2027-01-05",
@@ -919,7 +915,7 @@
             "summitTMinC": -21,
             "code": 71,
             "windMaxKmh": 7.6,
-            "precipProb": 14
+            "precipProb": 16
           },
           {
             "date": "2027-01-06",
@@ -930,7 +926,7 @@
             "summitTMinC": -17.6,
             "code": 71,
             "windMaxKmh": 7.2,
-            "precipProb": 8
+            "precipProb": 7
           },
           {
             "date": "2027-01-07",
@@ -1098,10 +1094,10 @@
         "station": "JMA Hakuba village station",
         "stationElevM": 701,
         "distanceKm": 3,
-        "asOf": "2026-12-27T22:00+09:00",
+        "asOf": "2026-12-28T01:00+09:00",
         "depthCm": 16,
         "depthChange24hCm": 5,
-        "depthChange7dCm": -3,
+        "depthChange7dCm": -1,
         "newSnow24hCm": 6,
         "newSnow7dCm": 23,
         "sweMm": null,
@@ -1163,22 +1159,11 @@
       },
       "forecast": {
         "timezone": "Asia/Tokyo",
-        "today": "2026-12-27",
-        "modelSnowLast24hCm": 10.4,
-        "modelSnowLast7dCm": 35,
-        "next7dSnowCm": 107.8,
+        "today": "2026-12-28",
+        "modelSnowLast24hCm": 7.1,
+        "modelSnowLast7dCm": 26.8,
+        "next7dSnowCm": 116.5,
         "days": [
-          {
-            "date": "2026-12-27",
-            "snowCm": 7.1,
-            "summitSnowCm": 12.1,
-            "tMaxC": -6.5,
-            "tMinC": -11.1,
-            "summitTMinC": -14.7,
-            "code": 73,
-            "windMaxKmh": 9.4,
-            "precipProb": 100
-          },
           {
             "date": "2026-12-28",
             "snowCm": 7.1,
@@ -1210,7 +1195,7 @@
             "summitTMinC": -15.7,
             "code": 73,
             "windMaxKmh": 8.2,
-            "precipProb": 96
+            "precipProb": 100
           },
           {
             "date": "2026-12-31",
@@ -1343,6 +1328,17 @@
             "code": 85,
             "windMaxKmh": 11,
             "precipProb": 53
+          },
+          {
+            "date": "2027-01-12",
+            "snowCm": null,
+            "summitSnowCm": null,
+            "tMaxC": null,
+            "tMinC": null,
+            "summitTMinC": null,
+            "code": null,
+            "windMaxKmh": null,
+            "precipProb": 52
           }
         ],
         "stale": false
