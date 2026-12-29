@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:32:04.418Z",
+  "generatedAt": "2026-12-29T18:08:47.476Z",
   "comparedWith": "2026-12-28T20:54:36.260Z",
   "note": "Snow in inches. Forecast changes compare the same dates in today's and the previous day's forecast (summit elevation).",
   "errors": [],
@@ -35,32 +35,39 @@
         "next7Days": {
           "from": "2026-12-29",
           "to": "2027-01-04",
-          "totalIn": 3.2,
+          "totalIn": 3.9,
           "comparedDays": 7,
           "yesterdaySaidIn": 2.6,
-          "changeIn": 0.6
+          "changeIn": 1.3
         },
         "days8to16": {
           "from": "2027-01-05",
           "to": "2027-01-13",
-          "totalIn": 3.5,
+          "totalIn": 7.6,
           "comparedDays": 8,
           "yesterdaySaidIn": 2.1,
-          "changeIn": 1.4
+          "changeIn": 4.7
         },
         "notableDays": [
           {
-            "date": "2027-01-05",
-            "label": "Tue, Jan 5",
-            "nowIn": 1.4,
+            "date": "2027-01-08",
+            "label": "Fri, Jan 8",
+            "nowIn": 2.6,
+            "wasIn": 0.7,
+            "changeIn": 2
+          },
+          {
+            "date": "2027-01-10",
+            "label": "Sun, Jan 10",
+            "nowIn": 1.7,
             "wasIn": 0,
-            "changeIn": 1.4
+            "changeIn": 1.7
           }
         ],
         "tripWindow": {
           "daysInRange": 4,
-          "totalIn": 1,
-          "changeIn": 0.1,
+          "totalIn": 3.5,
+          "changeIn": 2.6,
           "typicalIn": 8.1
         },
         "daily": [
@@ -82,11 +89,11 @@
           },
           {
             "date": "2027-01-02",
-            "in": 0.9
+            "in": 0.7
           },
           {
             "date": "2027-01-03",
-            "in": 2.3
+            "in": 3.1
           },
           {
             "date": "2027-01-04",
@@ -94,39 +101,39 @@
           },
           {
             "date": "2027-01-05",
-            "in": 1.4
+            "in": 0.2
           },
           {
             "date": "2027-01-06",
-            "in": 0.1
+            "in": 0
           },
           {
             "date": "2027-01-07",
-            "in": 0
+            "in": 0.7
           },
           {
             "date": "2027-01-08",
-            "in": 0
+            "in": 2.6
           },
           {
             "date": "2027-01-09",
-            "in": 1
+            "in": 0.7
           },
           {
             "date": "2027-01-10",
-            "in": 0.4
+            "in": 1.7
           },
           {
             "date": "2027-01-11",
-            "in": 0.6
+            "in": 0.5
           },
           {
             "date": "2027-01-12",
-            "in": 0
+            "in": 0.5
           },
           {
             "date": "2027-01-13",
-            "in": 0
+            "in": 0.8
           }
         ]
       }
@@ -154,48 +161,41 @@
         "next3Days": {
           "from": "2026-12-29",
           "to": "2026-12-31",
-          "totalIn": 0.2,
+          "totalIn": 0.5,
           "comparedDays": 3,
           "yesterdaySaidIn": 0,
-          "changeIn": 0.2
+          "changeIn": 0.5
         },
         "next7Days": {
           "from": "2026-12-29",
           "to": "2027-01-04",
-          "totalIn": 6.3,
+          "totalIn": 3.3,
           "comparedDays": 7,
           "yesterdaySaidIn": 1.6,
-          "changeIn": 4.7
+          "changeIn": 1.8
         },
         "days8to16": {
           "from": "2027-01-05",
           "to": "2027-01-13",
-          "totalIn": 1.7,
+          "totalIn": 9.1,
           "comparedDays": 8,
           "yesterdaySaidIn": 2.4,
-          "changeIn": -0.7
+          "changeIn": 6.1
         },
         "notableDays": [
           {
-            "date": "2027-01-02",
-            "label": "Sat, Jan 2",
-            "nowIn": 1.1,
+            "date": "2027-01-08",
+            "label": "Fri, Jan 8",
+            "nowIn": 4.8,
+            "wasIn": 0.9,
+            "changeIn": 3.9
+          },
+          {
+            "date": "2027-01-10",
+            "label": "Sun, Jan 10",
+            "nowIn": 1.9,
             "wasIn": 0,
-            "changeIn": 1.1
-          },
-          {
-            "date": "2027-01-03",
-            "label": "Sun, Jan 3",
-            "nowIn": 4.9,
-            "wasIn": 1.6,
-            "changeIn": 3.3
-          },
-          {
-            "date": "2027-01-05",
-            "label": "Tue, Jan 5",
-            "nowIn": 1.3,
-            "wasIn": 0.1,
-            "changeIn": 1.2
+            "changeIn": 1.9
           }
         ],
         "tripWindow": null,
@@ -206,11 +206,11 @@
           },
           {
             "date": "2026-12-30",
-            "in": 0
+            "in": 0.5
           },
           {
             "date": "2026-12-31",
-            "in": 0.2
+            "in": 0
           },
           {
             "date": "2027-01-01",
@@ -218,39 +218,39 @@
           },
           {
             "date": "2027-01-02",
-            "in": 1.1
+            "in": 0.8
           },
           {
             "date": "2027-01-03",
-            "in": 4.9
+            "in": 2
           },
           {
             "date": "2027-01-04",
-            "in": 0.2
+            "in": 0
           },
           {
             "date": "2027-01-05",
-            "in": 1.3
+            "in": 0.2
           },
           {
             "date": "2027-01-06",
-            "in": 0.2
+            "in": 0
           },
           {
             "date": "2027-01-07",
-            "in": 0
+            "in": 0.8
           },
           {
             "date": "2027-01-08",
-            "in": 0
+            "in": 4.8
           },
           {
             "date": "2027-01-09",
-            "in": 0.2
+            "in": 0.4
           },
           {
             "date": "2027-01-10",
-            "in": 0
+            "in": 1.9
           },
           {
             "date": "2027-01-11",
@@ -258,11 +258,11 @@
           },
           {
             "date": "2027-01-12",
-            "in": 0
+            "in": 0.2
           },
           {
             "date": "2027-01-13",
-            "in": 0
+            "in": 0.6
           }
         ]
       }
@@ -275,9 +275,9 @@
       "daysToGo": 39,
       "last24h": {
         "newSnowIn": 0,
-        "source": "resort report (Dec 28)",
-        "baseIn": 68,
-        "baseChangeIn": 0,
+        "source": "resort report (Dec 29)",
+        "baseIn": 62,
+        "baseChangeIn": -6,
         "liftsOpen": 12,
         "liftsTotal": 14,
         "liftsChange": 0,
@@ -290,34 +290,34 @@
         "next3Days": {
           "from": "2026-12-29",
           "to": "2026-12-31",
-          "totalIn": 1.1,
+          "totalIn": 2.1,
           "comparedDays": 3,
           "yesterdaySaidIn": 3.1,
-          "changeIn": -1.9
+          "changeIn": -1
         },
         "next7Days": {
           "from": "2026-12-29",
           "to": "2027-01-04",
-          "totalIn": 3.4,
+          "totalIn": 4.1,
           "comparedDays": 7,
           "yesterdaySaidIn": 6,
-          "changeIn": -2.6
+          "changeIn": -1.9
         },
         "days8to16": {
           "from": "2027-01-05",
           "to": "2027-01-13",
-          "totalIn": 2,
+          "totalIn": 6.4,
           "comparedDays": 8,
           "yesterdaySaidIn": 1.7,
-          "changeIn": 0.3
+          "changeIn": 4.7
         },
         "notableDays": [
           {
             "date": "2026-12-30",
             "label": "Wed, Dec 30",
-            "nowIn": 1,
+            "nowIn": 1.5,
             "wasIn": 2.8,
-            "changeIn": -1.8
+            "changeIn": -1.2
           },
           {
             "date": "2027-01-01",
@@ -329,16 +329,23 @@
           {
             "date": "2027-01-02",
             "label": "Sat, Jan 2",
-            "nowIn": 1.5,
+            "nowIn": 1.4,
             "wasIn": 0.1,
-            "changeIn": 1.4
+            "changeIn": 1.3
           },
           {
-            "date": "2027-01-07",
-            "label": "Thu, Jan 7",
-            "nowIn": 1.1,
+            "date": "2027-01-06",
+            "label": "Wed, Jan 6",
+            "nowIn": 1.7,
             "wasIn": 0,
-            "changeIn": 1.1
+            "changeIn": 1.7
+          },
+          {
+            "date": "2027-01-09",
+            "label": "Sat, Jan 9",
+            "nowIn": 1.9,
+            "wasIn": 0,
+            "changeIn": 1.9
           }
         ],
         "tripWindow": null,
@@ -349,11 +356,11 @@
           },
           {
             "date": "2026-12-30",
-            "in": 1
+            "in": 1.5
           },
           {
             "date": "2026-12-31",
-            "in": 0.2
+            "in": 0.6
           },
           {
             "date": "2027-01-01",
@@ -361,43 +368,43 @@
           },
           {
             "date": "2027-01-02",
-            "in": 1.5
+            "in": 1.4
           },
           {
             "date": "2027-01-03",
-            "in": 0
+            "in": 0.1
           },
           {
             "date": "2027-01-04",
-            "in": 0.7
-          },
-          {
-            "date": "2027-01-05",
-            "in": 0.1
-          },
-          {
-            "date": "2027-01-06",
-            "in": 0
-          },
-          {
-            "date": "2027-01-07",
-            "in": 1.1
-          },
-          {
-            "date": "2027-01-08",
             "in": 0.5
           },
           {
+            "date": "2027-01-05",
+            "in": 1.1
+          },
+          {
+            "date": "2027-01-06",
+            "in": 1.7
+          },
+          {
+            "date": "2027-01-07",
+            "in": 0.7
+          },
+          {
+            "date": "2027-01-08",
+            "in": 0.3
+          },
+          {
             "date": "2027-01-09",
-            "in": 0.2
+            "in": 1.9
           },
           {
             "date": "2027-01-10",
-            "in": 0.1
+            "in": 0.7
           },
           {
             "date": "2027-01-11",
-            "in": 0
+            "in": 0.1
           },
           {
             "date": "2027-01-12",
@@ -431,57 +438,43 @@
       },
       "forecast": {
         "next3Days": {
-          "from": "2026-12-29",
-          "to": "2026-12-31",
-          "totalIn": 20.2,
+          "from": "2026-12-30",
+          "to": "2027-01-01",
+          "totalIn": 22.4,
           "comparedDays": 3,
-          "yesterdaySaidIn": 19.8,
-          "changeIn": 0.3
+          "yesterdaySaidIn": 23.7,
+          "changeIn": -1.2
         },
         "next7Days": {
-          "from": "2026-12-29",
-          "to": "2027-01-04",
-          "totalIn": 61.9,
+          "from": "2026-12-30",
+          "to": "2027-01-05",
+          "totalIn": 58.6,
           "comparedDays": 7,
-          "yesterdaySaidIn": 62.3,
-          "changeIn": -0.4
+          "yesterdaySaidIn": 57.1,
+          "changeIn": 1.5
         },
         "days8to16": {
-          "from": "2027-01-05",
-          "to": "2027-01-13",
-          "totalIn": 39.8,
-          "comparedDays": 9,
-          "yesterdaySaidIn": 19.8,
-          "changeIn": 20
+          "from": "2027-01-06",
+          "to": "2027-01-14",
+          "totalIn": 22.7,
+          "comparedDays": 8,
+          "yesterdaySaidIn": 11.3,
+          "changeIn": 11.4
         },
         "notableDays": [
           {
-            "date": "2026-12-29",
-            "label": "Tue, Dec 29",
-            "nowIn": 15.9,
-            "wasIn": 13.7,
-            "changeIn": 2.2
-          },
-          {
             "date": "2026-12-31",
             "label": "Thu, Dec 31",
-            "nowIn": 1.4,
+            "nowIn": 1.6,
             "wasIn": 2.8,
-            "changeIn": -1.4
-          },
-          {
-            "date": "2027-01-01",
-            "label": "Fri, Jan 1",
-            "nowIn": 15.4,
-            "wasIn": 17.5,
-            "changeIn": -2.1
+            "changeIn": -1.2
           },
           {
             "date": "2027-01-02",
             "label": "Sat, Jan 2",
             "nowIn": 11.1,
             "wasIn": 9,
-            "changeIn": 2
+            "changeIn": 2.1
           },
           {
             "date": "2027-01-04",
@@ -524,32 +517,21 @@
             "nowIn": 0.6,
             "wasIn": 2.8,
             "changeIn": -2.2
-          },
-          {
-            "date": "2027-01-13",
-            "label": "Wed, Jan 13",
-            "nowIn": 7.8,
-            "wasIn": 0,
-            "changeIn": 7.8
           }
         ],
         "tripWindow": null,
         "daily": [
-          {
-            "date": "2026-12-29",
-            "in": 15.9
-          },
           {
             "date": "2026-12-30",
             "in": 2.9
           },
           {
             "date": "2026-12-31",
-            "in": 1.4
+            "in": 1.6
           },
           {
             "date": "2027-01-01",
-            "in": 15.4
+            "in": 18
           },
           {
             "date": "2027-01-02",
@@ -597,7 +579,11 @@
           },
           {
             "date": "2027-01-13",
-            "in": 7.8
+            "in": 0.4
+          },
+          {
+            "date": "2027-01-14",
+            "in": 0
           }
         ]
       }
