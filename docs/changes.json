@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2027-01-02T13:32:12.609Z",
+  "generatedAt": "2027-01-02T16:57:46.116Z",
   "comparedWith": "2027-01-01T18:18:34.020Z",
   "note": "Snow in inches. Forecast changes compare the same dates in today's and the previous day's forecast (summit elevation).",
-  "errors": [],
+  "errors": [
+    "vail/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=39.6205&longitude=-106.3735&elevation=3050&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "steamboat/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=40.4572&longitude=-106.7853&elevation=3221&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "whitefish/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=48.4855&longitude=-114.3525&elevation=1740&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16",
+    "hakuba/forecast: HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=36.6989&longitude=137.8317&elevation=1831&daily=snowfall_sum,temperature_2m_max,temperature_2m_min,weather_code,wind_speed_10m_max,precipitation_probability_max&timezone=auto&past_days=7&forecast_days=16"
+  ],
   "trips": [
     {
       "id": "vail",
@@ -331,7 +336,7 @@
       "daysToGo": 35,
       "last24h": {
         "newSnowIn": 2,
-        "source": "resort report (Jan 01)",
+        "source": "resort report (Jan 02)",
         "baseIn": 65,
         "baseChangeIn": 0,
         "liftsOpen": 12,
